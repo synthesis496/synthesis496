@@ -1,4 +1,4 @@
-# Chutiphon Bunloed
+# Chutiphong Bunloed
 
 **Independent Researcher Quantum Computing & Theoretical Physics**  
 📍 Buriram, Thailand | ✉️ [synthesis496@gmail.com](mailto:synthesis496@gmail.com)  
