@@ -104,7 +104,6 @@ An experimental passwordless authentication concept built around geometric and t
 
 #### [9. FD-PRC — Fibonacci-Dissipative Physical Reservoir Computing](https://github.com/synthesis496/FD-PRC)
 
-
 An experimental Python framework exploring physical reservoir computing without backpropagation. It combines golden-ratio quasi-periodic timing, limit-cycle stabilization, dissipative dynamics, and a unified three-mirror operator (symmetry, fold, and flip) to process time-series data.
 
 The repository includes:
@@ -114,6 +113,18 @@ The repository includes:
 - Limit-cycle phase-space mapping and dissipative memory control
 - Lightweight Ridge Regression readout for fast CPU training
 - Time-series forecasting and noise-resilience benchmarks
+
+#### 10. [photonic-reservoir-compressor](https://github.com/synthesis496/photonic-reservoir-compressor) — Hybrid Photonic-Electronic Data Compression
+
+An architectural blueprint and Python Coupled-Mode Theory (CMT) simulation prototype for ultrafast, lossless GHz sensor and telemetry data compression. It pairs a passive silicon-nitride (SiN) parallel-bus microring reservoir with a chronological ridge readout and a 12-bit rANS entropy coder.
+
+The repository includes:
+
+- Hardware-realistic SiN microring reservoir modeling (thermal drift, ~35 dB Ge photodetector noise, 8-bit ADC quantization, and bounded pump compensation)
+- L2R1 progressive bitstream supporting a low-latency lossy preview layer (10.375× compression) alongside exact 100% lossless recovery (3.712× full-stream compression)
+- Direct compression benchmarks outperforming industrial lossless codecs (Zstandard and LZ4) on continuous sensor waveforms
+- Oversampled 64-QAM/RRC nonlinear 5G/6G RF-channel evaluation and end-to-end system energy budget analysis
+- Verified Zenodo archive: [DOI: 10.5281/zenodo.24868303](https://doi.org)
 
 ---
 
